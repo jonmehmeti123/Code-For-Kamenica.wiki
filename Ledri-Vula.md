@@ -1,0 +1,1 @@
+Ledri ka publikuar kengen e tij "Piano Rap" me 1Shkurt qe eshte ne cilsimet 8K dhe 360shkalle.
